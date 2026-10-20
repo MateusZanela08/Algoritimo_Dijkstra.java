@@ -49,3 +49,5 @@ Também dá pra abrir a pasta como projeto no **NetBeans**.
 ---
 
 Outros exercícios: [exercicios-java](https://github.com/MateusZanela08/exercicios-java)
+
+Desenvolvido por **Mateus Zanela**.
